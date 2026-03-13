@@ -1,0 +1,52 @@
+# Saarathi Gesture Control — Default Configuration
+# Edit this file to customize gesture-to-action mappings.
+
+gestures:
+  open_palm:
+    action: play_pause
+    mode: tap
+    hold_frames: 4
+
+  fist:
+    action: mute_toggle
+    mode: tap
+    hold_frames: 4
+
+  point_up:
+    action: scroll_up
+    mode: continuous
+    hold_frames: 2
+    repeat_every: 3
+
+  point_down:
+    action: scroll_down
+    mode: continuous
+    hold_frames: 2
+    repeat_every: 3
+
+  peace:
+    action: next_slide
+    mode: tap
+    hold_frames: 4
+
+  three:
+    action: prev_slide
+    mode: tap
+    hold_frames: 4
+
+  thumbs_up:
+    action: volume_up
+    mode: continuous
+    hold_frames: 2
+    repeat_every: 5
+
+  thumbs_down:
+    action: volume_down
+    mode: continuous
+    hold_frames: 2
+    repeat_every: 5
+
+  pinch:
+    action: click
+    mode: tap
+    hold_frames: 3

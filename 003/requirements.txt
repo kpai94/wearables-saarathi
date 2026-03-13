@@ -1,0 +1,16 @@
+# Saarathi - Gesture-Based Device Control
+# Core dependencies
+
+# Computer vision & hand tracking
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+
+# OS-level action dispatch
+pyautogui>=0.9.54
+pynput>=1.7.6
+
+# Configuration
+pyyaml>=6.0
+
+# Math / arrays
+numpy>=1.24.0

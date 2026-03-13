@@ -1,0 +1,46 @@
+# Saarathi 002 — Fingerspelling Recognition Defaults
+# Override any of these values with a custom config file.
+
+model:
+  hidden_dims: [256, 128]
+  dropout: 0.3
+  input_dim: 103
+  num_classes: 26
+
+training:
+  epochs: 100
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  val_split: 0.2
+  patience: 15
+
+stabilizer:
+  confidence_threshold: 0.80
+  hold_frames: 12        # ~0.4 sec at 30fps
+  transition_threshold: 5
+  word_pause_frames: 45  # ~1.5 sec = word boundary
+
+gestures:
+  enabled: true
+  thumbs_up:
+    thumb_curl_min: 0.65       # Minimum curl ratio for thumb (extended)
+    finger_curl_max: 0.50      # Maximum curl ratio for other fingers (curled)
+    thumb_above_offset: 0.2    # How far thumb tip must be above index MCP
+    word_boundary_frames: 10   # ~0.33s at 30fps → commit word
+    sentence_end_frames: 36    # ~1.2s at 30fps → commit sentence + announce
+
+tts:
+  enabled: false               # Set to true to enable speech output
+  speak_letters: false         # Announce each confirmed letter
+  speak_words: true            # Speak completed words
+  speak_sentences: true        # Speak full sentence on sentence end
+  voice: null                  # macOS voice name (null = system default)
+  rate: 200                    # Speech rate (words per minute)
+
+augmentation:
+  spatial_jitter_std: 0.01
+  scale_range: [0.9, 1.1]
+  rotation_range_deg: 15
+  landmark_dropout_prob: 0.05
+  mirror_prob: 0.5

@@ -1,0 +1,3 @@
+*.xcframework/
+.env
+*.env

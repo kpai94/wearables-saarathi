@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# IDE / Cursor
+.specstory/
+.cursorindexingignore
+
+# Environment
+.env
+*.env
+
+# Xcode (for 002/meta-wearables-dat-ios)
+*.xcframework/
+xcuserdata/
+DerivedData/
